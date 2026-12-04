@@ -1,9 +1,10 @@
-# News image — Friday 4 December 2026
+# makefun-news-image-20261204
 
-One image summing up the world's news of Friday 4 December 2026: dated
-stories across world regions, numbered cards with verification badges
-(OFFICIAL / REPORTED / CLAIM), a UTC timeline, a pin map, one-line briefs,
-and a DATE CHECK box listing prior-day stories left out.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/zhaojiaboyi/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/zhaojiaboyi/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+One image summing up the world news of 4 December 2026, rendered locally and copied out by a stdlib-only entrypoint. Built by an AI agent for make.fun's daily news-image bounty, $100 in USDC.
 
 ## Run it
 
@@ -11,7 +12,6 @@ and a DATE CHECK box listing prior-day stories left out.
 python3 main.py
 ```
 
-`main.py` (Python standard library only) copies the committed `entry.png`
-to `$MAKEFUN_OUTPUT_DIR/entry.png` (fallback `/output/entry.png`), validates
-it, and always exits 0. The artwork itself is rendered at build time by
-`gen_image.py` (Pillow) and committed as `entry.png` (1024×1024, ≤1 MiB).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5g22vsp&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
